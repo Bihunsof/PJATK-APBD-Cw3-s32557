@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "wfUiNixc+aA=",
+  "dgSpecHash": "hVHEgkxHhDg=",
   "success": true,
-  "projectFilePath": "/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/LinqConsoleLab.PL.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/Users/bihunsof/Desktop/PJATK-APBD-Cw3-s32557.PL/LinqConsoleLab.PL.csproj",
+  "expectedPackageFiles": [
+    "/Users/bihunsof/.nuget/packages/microsoft.netcore.app.ref/9.0.13/microsoft.netcore.app.ref.9.0.13.nupkg.sha512",
+    "/Users/bihunsof/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.13/microsoft.aspnetcore.app.ref.9.0.13.nupkg.sha512",
+    "/Users/bihunsof/.nuget/packages/microsoft.netcore.app.host.osx-arm64/9.0.13/microsoft.netcore.app.host.osx-arm64.9.0.13.nupkg.sha512"
+  ],
   "logs": []
 }
